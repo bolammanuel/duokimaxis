@@ -1,6 +1,6 @@
 import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { TeamGrid } from '../components/TeamGrid';
+// import { TeamGrid } from '../components/TeamGrid';
 import { AnimatedLogo } from '../components/AnimatedLogo';
 
 export function About() {
@@ -30,6 +30,7 @@ export function About() {
           </p>
         </div>
       </section>
+      {/* Team section temporarily hidden. Uncomment this block and the TeamGrid import to restore.
       <section className="container studio-team" aria-labelledby="team-heading">
         <div className="section-heading section-heading--small">
           <h2 className="eyebrow" id="team-heading">
@@ -39,6 +40,7 @@ export function About() {
         </div>
         <TeamGrid />
       </section>
+      */}
       <section className="studio-principles section-space">
         <div className="container">
           <div className="section-heading">

@@ -1,9 +1,10 @@
-import { ArrowDownRight, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
+// import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { PROJECTS_DATA, SERVICES_DATA, PROCESS_STEPS } from '../data/content';
 import { ProjectVisual } from '../components/ProjectVisual';
 import { ProjectShowcaseGrid } from '../components/ProjectShowcaseGrid';
-import { TeamGrid } from '../components/TeamGrid';
+// import { TeamGrid } from '../components/TeamGrid';
 
 export function Home() {
   return (
@@ -135,6 +136,7 @@ export function Home() {
           ))}
         </ol>
       </section>
+      {/* Team section temporarily hidden. Uncomment this block and its imports to restore.
       <section className="studio-section section-space" aria-labelledby="studio-heading">
         <div className="container">
           <div className="section-heading">
@@ -158,6 +160,7 @@ export function Home() {
           <TeamGrid compact />
         </div>
       </section>
+      */}
     </>
   );
 }
